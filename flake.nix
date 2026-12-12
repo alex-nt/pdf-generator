@@ -1,6 +1,6 @@
 {
   description = "A simple Go package";
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/release-26.05";
+  inputs.nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
 
   outputs =
     { self, nixpkgs }:
@@ -45,7 +45,7 @@
             # remeber to bump this hash when your dependencies change.
             #vendorSha256 = pkgs.lib.fakeHash;
 
-            vendorHash = "sha256-MoJ8DDcgdl1Wv8Yy6vmKdzUO332bT5UTNaifcCDyrwU=";
+            vendorHash = "sha256-nbA4v5ftMQ07dY7QmLmq4GCZgE8Kdc10iUeLhaVPID8=";
           };
         }
       );
